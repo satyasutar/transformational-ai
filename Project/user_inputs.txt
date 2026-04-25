@@ -1,0 +1,11 @@
+Transformational AI: Analyzing Ecommerce Large Datasets for Machine Learning
+Completed by: Satya Sutar
+—————————————-
+
+Question 1: Columns - rating(float), title(string), text(string), images (dictionary), asin(string), parent asin(string), user_id(string), timestamp(string), helpful_vote(int), verified_purchase(boolean). Rating is orgnaized in a title and text with rating for each review
+Question 2: Yes that was the response I expected, but did not expect that it would only show the first 5 rows
+Question 3: We passed an argument of 10 to the dataframe head function within pandas instead of default value
+Question 4: the metadata dataset has more detailed data about the products like main category, diffeten categories the product is part of, price, video along with images etc. There are more columns available for the dataset
+Question 5: The info() function was the most useful, as it gives a lot of metadata around count of rows in the dataframe. DataType and count of non nullable objects per column. Additionally it gives the memory usage of the data too
+Question 6: Most products are in the lower price range. Less price products appear more frequently
+Question 7: Most data points cluster in the lower price range. Highly rated products exists across all price ranges from low to high
